@@ -21,8 +21,8 @@ To play the music by using the Arduino, it need to store the audio files in the 
 7. 1K,10K Resistors
 8. 2 Push buttons 
 
-Problems/challenge
-1. Exits noise: With the music plying the, the noise from the circuit and 
+**Problems/challenge**
+1. Exits noise: With the music plying the, the noise from the circuit and and speaker always exist through the music.
 2. Limitation:  LM386 circuit is only for the speaker. For other Arduino
 3. The whole circuit connection often loose contacts
 
