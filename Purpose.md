@@ -1,1 +1,0 @@
-To play the music by using the Arduino, it need to store the audio files in the .wav format in the SD card reader module. Use two push buttons to change the track and start or pause the audio files respectively, press again to change track to the next song. The Arduino music player plays the music by the order.
