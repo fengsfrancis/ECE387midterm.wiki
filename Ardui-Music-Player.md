@@ -1,9 +1,11 @@
 By Shuhan Feng
 
 **Introduction** 
+
 For this midterm project, the goal is to make a music player by using the Arduino Uno Board. General Arduino board has a lot of pins free that can build simple music player in a fast and easy way. Because the Arduino community has already created some audio libraries, it can help users to develop the audio player project much easier and more efficient.
 
 **Purpose**
+
 To play the music by using the Arduino, it need to store the audio files in the .wav format in the SD card reader module. Use two push buttons to change the track and start or pause the audio files respectively, press again to change track to the next song. The Arduino music player plays the music by the order.
 
 **Function**
@@ -24,11 +26,13 @@ To play the music by using the Arduino, it need to store the audio files in the 
 8. 2 Push buttons 
 
 **Design**
+
 For playing the audio files in Arduino Uno from the SD card, first it need to convert to WAV format. Arduino Board can play the audio file in a specific format by using the online convert websites to convert any audio file on the computer into that specific WAV file. https://audio.online-convert.com/convert-to-wav
 Then interface a SD card module with Arduino. The Arduino and SD card communicate by using the SPI communication protocol. The Module is interfaced with the SPI pins of the Arduino with specific pins.
 Follow the circuit diagram to do the connection and program the code.
 
-How does it work
+**How does it work**
+
 Through the test, the speaker can play the music. 
 The noise after pressing push button was loud.
 During the demo, the connection has problem with the SD card reading. 
@@ -39,12 +43,14 @@ During the demo, the connection has problem with the SD card reading.
 3. The whole circuit connection often loose contacts
 
 **Known Issues**
+
 The noise exists.
 The connection has problem with SD card reading. 
 The wiring sometimes loose contacts.
 
 **Conclusion**
-It also can up the creativity to make a speaking clock, voice assistant, talking robot, voice alert security system and much more.
+
+It also can up the creativity to make a speaking clock, voice assistant, talking robot, voice alert security system and much more. 
 
 
 
