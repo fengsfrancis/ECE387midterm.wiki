@@ -50,9 +50,10 @@ The wiring sometimes loose contacts.
 
 **Conclusion**
 
-It also can up the creativity to make a speaking clock, voice assistant, talking robot, voice alert security system and much more. 
+The Arduino music player also can be up the creativity to make a speaking clock, voice assistant, talking robot, voice alert security system and much more. Widely using of Arduino is one of the reason that users like to do the project or creation. 
 
-Reference
+**Reference**
+
 LM386 Low Voltage Audio Power Amplifiers. (n.d.). Retrieved March 15, 2018, from https://www.digikey.com/en/product-highlight/t/texas-instruments/lm386-low-voltage-audio-power-amplifiers
 Raj, B. (n.d.). Simple Arduino Audio Player and Amplifier with LM386. Retrieved March 16, 2018, from https://circuitdigest.com/microcontroller-projects/arduino-audio-music-player
 
