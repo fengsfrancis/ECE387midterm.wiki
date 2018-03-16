@@ -21,7 +21,10 @@ To play the music by using the Arduino, it need to store the audio files in the 
 7. 1K,10K Resistors
 8. 2 Push buttons 
 
-Design
+**Design**
+For playing the audio files in Arduino Uno from the SD card, first it need to convert to WAV format. Arduino Board can play the audio file in a specific format by using the online convert websites to convert any audio file on the computer into that specific WAV file. https://audio.online-convert.com/convert-to-wav
+Then interface a SD card module with Arduino. The Arduino and SD card communicate by using the SPI communication protocol. The Module is interfaced with the SPI pins of the Arduino with specific pins.
+Follow the circuit diagram to do the connection and program the code.
 
 How does it work
 
