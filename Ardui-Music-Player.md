@@ -21,11 +21,19 @@ To play the music by using the Arduino, it need to store the audio files in the 
 7. 1K,10K Resistors
 8. 2 Push buttons 
 
+Design
+
+How does it work
+
+
 **Problems/challenge**
-1. Exits noise: With the music plying the, the noise from the circuit and and speaker always exist through the music.
-2. Limitation:  LM386 circuit is only for the speaker. For other Arduino
+1. Exits noise: With the music playing, the noise from the circuit and speaker always exist through the music playing. Because of the loosing contacts between the wiring interface, from the SD card reader module to the Uno board, the wiring on bread board and the speaker, the sound is not feel much comfortable. And the LM386 audio amplifier sometimes cannot do the noise cancelation. 
+2. Limitation:  The gain of the LM386 cannot be controlled well. LM386 are power amplifiers designed for use in low voltage consumer applications. Gains between 20 and 200 need to be realized by adding a selected resistor in series with the same 10uF capacitor.
 3. The whole circuit connection often loose contacts
 
+
+**Conclusion**
+It also can up the creativity to make a speaking clock, voice assistant, talking robot, voice alert security system and much more.
 
 
 
